@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import type { PostMeta } from "@/lib/posts";
 import { CategoryTag } from "./CategoryTag";
@@ -25,13 +26,37 @@ export function LatestSidebar({ posts, title = "Latest" }: Props) {
       <ul className="divide-y divide-line">
         {posts.map((post) => (
           <li key={post.href} className="py-5">
-            <CategoryTag category={post.category} label={post.categoryLabel} />
-            <h3 className="mt-1.5 font-display text-xl leading-snug tracking-tight">
-              <Link href={post.href} className="hover:text-accent">
-                {post.title}
+            <div className="flex gap-4">
+              <Link
+                href={post.href}
+                className="relative h-[72px] w-[72px] shrink-0 overflow-hidden bg-band"
+              >
+                {post.image ? (
+                  <Image
+                    src={post.image}
+                    alt=""
+                    fill
+                    className="object-cover"
+                    sizes="72px"
+                  />
+                ) : (
+                  <div className="absolute inset-0 bg-gradient-to-br from-accent-soft to-band" />
+                )}
               </Link>
-            </h3>
-            <p className="mt-2 text-sm text-muted">By {post.author}</p>
+
+              <div className="min-w-0 flex-1">
+                <CategoryTag
+                  category={post.category}
+                  label={post.categoryLabel}
+                />
+                <h3 className="mt-1.5 text-[17px] font-semibold leading-snug tracking-[-0.02em]">
+                  <Link href={post.href} className="hover:text-accent">
+                    {post.title}
+                  </Link>
+                </h3>
+                <p className="mt-2 text-sm text-muted">By {post.author}</p>
+              </div>
+            </div>
           </li>
         ))}
       </ul>

@@ -34,17 +34,17 @@ export function JourneySnapshot() {
   ];
 
   return (
-    <section className="border-t border-line bg-band">
-      <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
-        <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
-          <div className="max-w-2xl">
-            <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-accent">
+    <section style={{ backgroundColor: "#bae6fd" }}>
+      <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20">
+        <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+          <div className="max-w-3xl">
+            <p className="text-[12px] font-medium uppercase tracking-[0.18em] text-[#0369a1]">
               Brand Ambassador Journey
             </p>
-            <h2 className="mt-2 font-display text-3xl tracking-tight sm:text-4xl">
+            <h2 className="mt-4 text-[36px] font-semibold leading-[1.05] tracking-[-0.04em] text-[#0c4a6e] sm:text-[48px] lg:text-[65px]">
               My LifeWave numbers — open book
             </h2>
-            <p className="mt-3 text-muted">
+            <p className="mt-5 max-w-xl text-[17px] leading-relaxed text-[#075985]">
               Monthly income, partners who joined under me, patches sold, and
               the SEO keywords that brought leads. Updated so my team can see
               what actually works.
@@ -52,38 +52,51 @@ export function JourneySnapshot() {
           </div>
           <Link
             href="/my-journey"
-            className="text-[11px] font-semibold uppercase tracking-[0.14em] text-accent"
+            className="inline-flex shrink-0 items-center gap-2 self-start bg-[#0c4a6e] px-5 py-3 text-[12px] font-semibold uppercase tracking-[0.14em] text-white transition hover:bg-[#0369a1] lg:self-end"
           >
-            Full journey →
+            Full journey
+            <span aria-hidden>→</span>
           </Link>
         </div>
 
-        <div className="mt-10 grid gap-px bg-line sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-14 grid grid-cols-2 gap-x-8 gap-y-10 lg:grid-cols-4">
           {stats.map((stat) => (
-            <div key={stat.label} className="bg-band px-5 py-6 sm:bg-background">
-              <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-muted">
+            <div key={stat.label} className="animate-fade-up">
+              <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-[#0369a1]">
                 {stat.label}
               </p>
-              <p className="mt-2 font-display text-3xl tracking-tight sm:text-4xl">
+              <p className="mt-3 text-[42px] font-semibold tracking-[-0.04em] text-[#0c4a6e] sm:text-[48px]">
                 {stat.value}
               </p>
-              <p className="mt-1 text-sm text-muted">{stat.hint}</p>
+              <p className="mt-1 text-[14px] text-[#0284c7]">{stat.hint}</p>
             </div>
           ))}
         </div>
 
-        <div className="mt-8 border border-line bg-background p-5 sm:p-6">
-          <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-muted">
-            Top keywords · {latest.monthLabel}
-          </p>
-          <ul className="mt-4 divide-y divide-line">
-            {latest.topKeywords.map((kw) => (
+        <div className="mt-14">
+          <div className="flex items-baseline justify-between gap-4">
+            <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-[#0369a1]">
+              Top keywords
+            </p>
+            <p className="text-[13px] text-[#0284c7]">{latest.monthLabel}</p>
+          </div>
+
+          <ul className="mt-5 space-y-0">
+            {latest.topKeywords.map((kw, index) => (
               <li
                 key={kw.keyword}
-                className="flex flex-col gap-1 py-3 sm:flex-row sm:items-baseline sm:justify-between"
+                className="flex flex-col gap-1 border-t border-[#7dd3fc] py-4 sm:flex-row sm:items-center sm:justify-between"
+                style={{
+                  borderBottom:
+                    index === latest.topKeywords.length - 1
+                      ? "1px solid #7dd3fc"
+                      : undefined,
+                }}
               >
-                <span className="font-medium">{kw.keyword}</span>
-                <span className="text-sm text-muted">
+                <span className="text-[17px] font-medium tracking-[-0.01em] text-[#0c4a6e]">
+                  {kw.keyword}
+                </span>
+                <span className="text-[14px] tabular-nums text-[#0369a1]">
                   {kw.leads} leads · {kw.joins} joined
                 </span>
               </li>
@@ -91,7 +104,7 @@ export function JourneySnapshot() {
           </ul>
         </div>
 
-        <IncomeDisclaimer className="mt-6 max-w-3xl" />
+        <IncomeDisclaimer className="mt-10 max-w-3xl text-[#0369a1]/70" />
       </div>
     </section>
   );

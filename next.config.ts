@@ -1,17 +1,10 @@
+import path from "path";
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  cacheComponents: true,
-  partialPrefetching: true,
-  turbopack: {
-    root: process.cwd(),
-    rules: {
-      "*.css": {
-        loaders: ["@tailwindcss/turbopack"],
-        as: "*.css",
-      },
-    },
-  },
+  // Keep production builds on Webpack for Hostinger compatibility.
+  // Turbopack CSS loader was panicking during `next build` on their runners.
+  outputFileTracingRoot: path.join(__dirname),
   images: {
     remotePatterns: [
       {
