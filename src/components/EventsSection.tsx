@@ -77,11 +77,11 @@ export function EventsSection() {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col items-center justify-center gap-6 md:flex-row md:items-stretch md:gap-7">
+        <div className="-mx-4 mt-12 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-3 md:mx-0 md:justify-center md:gap-7 md:overflow-visible md:px-0 md:pb-0">
           {events.map((event) => (
             <article
               key={event.slug}
-              className="flex w-full max-w-[280px] flex-col overflow-hidden rounded-md border border-[#d4d4d8] bg-white md:min-h-[620px]"
+              className="flex w-[78vw] max-w-[280px] shrink-0 snap-start flex-col overflow-hidden rounded-md border border-[#d4d4d8] bg-white md:w-full md:min-h-[620px]"
             >
               <div
                 className="grid h-[140px] w-full"

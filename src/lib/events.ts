@@ -14,14 +14,14 @@ export type EventItem = {
 
 export const events: EventItem[] = [
   {
-    slug: "weekly-recruiting-lab",
-    title: "weekly recruiting lab+",
-    shortTitle: "recruiting lab+",
+    slug: "weekly-mamak",
+    title: "weekly mamak+",
+    shortTitle: "weekly mamak+",
     description:
-      "Live practice for conversations, follow-ups, and closing Brand Partner invites without pressure.",
-    format: "Live Zoom · every Thursday",
+      "Casual face-to-face mamak sessions to meet new recruits, share the LifeWave story, and build real relationships.",
+    format: "Physical mamak",
     length: "60 minutes",
-    level: "All partners",
+    level: "New recruit",
     accent: "#9d174d",
     accentSoft: "#fce7f3",
     hosts: [
