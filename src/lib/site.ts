@@ -1,9 +1,9 @@
 export const siteConfig = {
-  name: "Muaz Poh's Lifewave",
-  shortName: "Muaz Poh's Lifewave",
+  name: "Cahaya Lifewave",
+  shortName: "Cahaya Lifewave",
   tagline: "Build a wellness business you can teach",
   description:
-    "Independent LifeWave Brand Partner journal from Muaz Poh — weekly recruiting tasks, commission stories, and a playbook your downline can replicate with SEO.",
+    "Independent LifeWave Brand Partner journal from Cahaya Lifewave — weekly recruiting tasks, commission stories, and a playbook your downline can replicate with SEO.",
   author: {
     name: "Muaz Poh",
     role: "LifeWave Brand Partner",

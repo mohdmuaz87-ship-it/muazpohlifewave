@@ -1,4 +1,4 @@
-# Muaz Poh's Lifewave — Brand Partner Marketing Site
+# Cahaya Lifewave — Brand Partner Marketing Site
 
 Personal LifeWave Brand Partner journal built with Next.js. Editorial (mindbodygreen-inspired) layout for recruiting, teaching, and SEO lead generation. Shop and Join CTAs link out to your official LifeWave referral URLs.
 

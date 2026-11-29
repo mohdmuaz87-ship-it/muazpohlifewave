@@ -6,7 +6,7 @@ import { siteConfig } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Join as Brand Partner",
   description:
-    "Join Muaz Poh's Lifewave as an independent LifeWave Brand Partner. Get the recruiting playbook, weekly tasks, and SEO lead system.",
+    "Join Cahaya Lifewave as an independent LifeWave Brand Partner. Get the recruiting playbook, weekly tasks, and SEO lead system.",
 };
 
 const pillars = [

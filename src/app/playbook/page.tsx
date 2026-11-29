@@ -6,7 +6,7 @@ import { categories } from "@/lib/categories";
 export const metadata: Metadata = {
   title: "Playbook",
   description:
-    "Muaz Poh's Lifewave Brand Partner playbook — keyword research, article templates, weekly tasks, and succession habits for SEO leads.",
+    "Cahaya Lifewave Brand Partner playbook — keyword research, article templates, weekly tasks, and succession habits for SEO leads.",
 };
 
 const steps = [
