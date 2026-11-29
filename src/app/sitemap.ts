@@ -14,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "",
     "/my-journey",
     "/journal",
+    "/events",
     "/products",
     "/join",
     "/about",

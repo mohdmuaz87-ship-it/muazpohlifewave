@@ -17,6 +17,7 @@ export const siteConfig = {
   nav: [
     { href: "/my-journey", label: "My Journey" },
     { href: "/journal", label: "Journal" },
+    { href: "/events", label: "Events" },
     { href: "/products", label: "Products" },
     { href: "/playbook", label: "Playbook" },
     { href: "/join", label: "Join" },

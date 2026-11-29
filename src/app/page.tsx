@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { EventsSection } from "@/components/EventsSection";
 import { FeaturedStory } from "@/components/FeaturedStory";
 import { JoinCTA } from "@/components/JoinCTA";
 import { JourneySnapshot } from "@/components/JourneySnapshot";
@@ -30,6 +31,8 @@ export default function HomePage() {
       ) : null}
 
       <JourneySnapshot />
+
+      <EventsSection />
 
       <section className="border-t border-line">
         <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
